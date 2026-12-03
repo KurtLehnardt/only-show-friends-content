@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Only Show Friends Content",
+    "version": "1.0.0",
+    "description": "Hides every Facebook feed post that isn't from one of your friends: ads, Pages, groups, suggestions and people you only follow.",
+    "permissions": ["storage"],
+    "content_scripts": [
+      {
+        "matches": ["https://www.facebook.com/*", "https://web.facebook.com/*"],
+        "js": ["core.js", "content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+}
